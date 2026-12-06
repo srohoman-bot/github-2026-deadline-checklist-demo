@@ -1,0 +1,14 @@
+name: pr-control
+
+# 比較用の対照群。pull_request は 12/2 の変更の影響を受けず、普通に実行される。
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  hello:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "pull_request で動いています（読み取り専用トークン・シークレットなし）"
