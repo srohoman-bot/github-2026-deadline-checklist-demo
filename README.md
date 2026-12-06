@@ -9,3 +9,5 @@ Qiita 記事「年末年始までに確認したい GitHub の期限つき変更
 | `.github/workflows/pr-control.yml` | `pull_request` | 比較用。常に実行される |
 
 どちらのワークフローも、PR のコードを checkout せず、シークレットも使いません。
+
+PR を作ってワークフローを起動するための変更です。
